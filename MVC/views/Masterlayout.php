@@ -36,7 +36,12 @@
                             </div>
                     </td>
                     <td style="padding-top: 0px;vertical-align: top;">
-                        
+                    <?php 
+        // Đây là đoạn còn thiếu nè
+        if(isset($data["page"])){
+            require_once "./MVC/Views/Pages/".$data["page"].".php";
+        }
+    ?>
                     </td>
                 </tr>
             </table>
